@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Fallback redirect if JavaScript is off: to Telegram after 2s. -->
+    <meta http-equiv="refresh" content="2;url=https://t.me/+VNhwCT5ADFkwMTQ1" />
+    <link rel="icon" href="data:," />
+    <title>RAFI-ZONE — Join</title>
+    <meta name="description" content="RAFI-ZONE — Trading Education & Learning, Technical Analysis, Financial Market Insights. Telegram চ্যানেলে JOIN করুন।" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #070b16;
+        --bg-2: #0b1120;
+        --card: #101828;
+        --card-edge: rgba(245, 197, 66, 0.35);
+        --gold: #f5c542;
+        --gold-deep: #c9930a;
+        --gold-soft: #ffe08a;
+        --ink: #f4f6fb;
+        --muted: #9aa7bd;
+        --tg: #2aabee;
+        --tg-deep: #1d8fd1;
+        --green: #2ecc71;
+        --violet: #a06bff;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: "Hind Siliguri", system-ui, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(1100px 600px at 50% -10%, rgba(245, 197, 66, 0.14), transparent 60%),
+          radial-gradient(900px 700px at 85% 110%, rgba(42, 171, 238, 0.10), transparent 60%),
+          linear-gradient(180deg, var(--bg-2), var(--bg));
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 16px 28px;
+        overflow-x: hidden;
+      }
+      /* Faint candlestick chart backdrop */
+      .chart-bg {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.5;
+      }
+      .chart-bg svg { width: 100%; height: 100%; display: block; }
+
+      main {
+        position: relative;
+        width: 100%;
+        max-width: 430px;
+      }
+      .card {
+        background: linear-gradient(180deg, #131d33, var(--card));
+        border: 1px solid var(--card-edge);
+        border-radius: 24px;
+        padding: 34px 26px 28px;
+        text-align: center;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(0,0,0,0.2), 0 0 60px rgba(245, 197, 66, 0.07);
+      }
+
+      /* Logo medallion */
+      .logo {
+        width: 118px;
+        height: 118px;
+        margin: 0 auto 18px;
+        border-radius: 50%;
+        background:
+          radial-gradient(circle at 32% 28%, #2a3a5f, #0d1526 70%);
+        border: 2px solid var(--gold);
+        box-shadow: 0 0 0 6px rgba(245, 197, 66, 0.12), 0 14px 34px rgba(0, 0, 0, 0.5), inset 0 0 24px rgba(245, 197, 66, 0.15);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1px;
+      }
+      .logo .qx {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 900;
+        font-size: 40px;
+        letter-spacing: 1px;
+        line-height: 1;
+        background: linear-gradient(180deg, var(--gold-soft) 20%, var(--gold) 55%, var(--gold-deep));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        text-shadow: none;
+        filter: drop-shadow(0 2px 0 rgba(90, 60, 0, 0.55));
+      }
+      .logo .tz {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        font-size: 10.5px;
+        letter-spacing: 3.5px;
+        color: #e8edf7;
+        margin-left: 3.5px;
+      }
+      .logo .rule {
+        width: 52px;
+        height: 2px;
+        border-radius: 2px;
+        background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        margin-top: 5px;
+      }
+
+      h1 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 900;
+        font-size: 27px;
+        letter-spacing: 1.5px;
+        margin: 0 0 6px;
+        color: var(--ink);
+      }
+      .subs {
+        margin: 0 0 20px;
+        color: var(--muted);
+        font-size: 15px;
+        font-weight: 500;
+      }
+      .subs b { color: var(--gold-soft); font-weight: 700; }
+
+      .pitch {
+        font-size: 19px;
+        font-weight: 600;
+        line-height: 1.55;
+        margin: 0 0 6px;
+      }
+      .pitch .hl-green { color: var(--green); font-weight: 700; }
+      .pitch .hl-violet { color: var(--violet); font-weight: 700; }
+      .pitch-sub {
+        color: var(--muted);
+        font-size: 15.5px;
+        margin: 0 0 20px;
+      }
+
+      .result-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid rgba(245, 197, 66, 0.55);
+        background: linear-gradient(180deg, rgba(245, 197, 66, 0.16), rgba(245, 197, 66, 0.06));
+        color: var(--gold-soft);
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        font-size: 13px;
+        letter-spacing: 0.6px;
+        padding: 9px 16px;
+        border-radius: 999px;
+        margin-bottom: 24px;
+      }
+      .result-badge .dot {
+        width: 8px; height: 8px; border-radius: 50%;
+        background: var(--green);
+        box-shadow: 0 0 10px var(--green);
+        flex: none;
+      }
+
+      .join-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 11px;
+        width: 100%;
+        min-height: 60px;
+        padding: 14px 20px;
+        border-radius: 16px;
+        background: linear-gradient(180deg, var(--tg), var(--tg-deep));
+        color: #fff;
+        text-decoration: none;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        font-size: 19px;
+        letter-spacing: 1.2px;
+        box-shadow: 0 14px 30px rgba(42, 171, 238, 0.35), inset 0 1px 0 rgba(255,255,255,0.35);
+        transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+        animation: pulse 1.6s ease-in-out infinite;
+      }
+      .join-btn:hover { filter: brightness(1.07); }
+      .join-btn:active { transform: scale(0.98); }
+      .join-btn svg { flex: none; }
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 14px 30px rgba(42, 171, 238, 0.35), 0 0 0 0 rgba(42, 171, 238, 0.45), inset 0 1px 0 rgba(255,255,255,0.35); }
+        50% { box-shadow: 0 14px 30px rgba(42, 171, 238, 0.35), 0 0 0 12px rgba(42, 171, 238, 0), inset 0 1px 0 rgba(255,255,255,0.35); }
+      }
+
+      .countdown {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+        color: var(--muted);
+        font-size: 15px;
+        font-weight: 500;
+      }
+      .count-num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 1.5px solid rgba(245, 197, 66, 0.55);
+        background: rgba(245, 197, 66, 0.08);
+        color: var(--gold-soft);
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        font-size: 16px;
+        flex: none;
+      }
+
+      .foot {
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 13.5px;
+        text-align: center;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .join-btn { animation: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="chart-bg" aria-hidden="true">
+      <svg preserveAspectRatio="none" viewBox="0 0 1440 900">
+        <g opacity="0.16">
+          <polyline points="0,700 180,640 360,672 540,560 720,596 900,470 1080,512 1260,400 1440,436" fill="none" stroke="#f5c542" stroke-width="2.5"/>
+          <g stroke-width="7">
+            <line x1="120" y1="600" x2="120" y2="690" stroke="#2ecc71"/><rect x="106" y="622" width="28" height="46" fill="#2ecc71"/>
+            <line x1="300" y1="590" x2="300" y2="676" stroke="#e74c3c"/><rect x="286" y="606" width="28" height="48" fill="#e74c3c"/>
+            <line x1="480" y1="500" x2="480" y2="592" stroke="#2ecc71"/><rect x="466" y="520" width="28" height="48" fill="#2ecc71"/>
+            <line x1="660" y1="520" x2="660" y2="606" stroke="#e74c3c"/><rect x="646" y="538" width="28" height="46" fill="#e74c3c"/>
+            <line x1="840" y1="420" x2="840" y2="512" stroke="#2ecc71"/><rect x="826" y="440" width="28" height="48" fill="#2ecc71"/>
+            <line x1="1020" y1="452" x2="1020" y2="540" stroke="#2ecc71"/><rect x="1006" y="470" width="28" height="46" fill="#2ecc71"/>
+            <line x1="1200" y1="350" x2="1200" y2="442" stroke="#e74c3c"/><rect x="1186" y="368" width="28" height="48" fill="#e74c3c"/>
+            <line x1="1350" y1="372" x2="1350" y2="458" stroke="#2ecc71"/><rect x="1336" y="390" width="28" height="44" fill="#2ecc71"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <main>
+      <section class="card" aria-label="RAFI-ZONE Telegram চ্যানেলে যোগ দিন">
+        <div class="logo" aria-hidden="true">
+          <span class="qx" style="font-size:52px; background:none; -webkit-background-clip:initial; background-clip:initial; color:initial; filter:none;">👑</span>
+          <span class="tz">RAFI</span>
+          <span class="rule"></span>
+        </div>
+
+        <h1>RAFI-ZONE</h1>
+
+        <p class="pitch">📚 Trading Education &amp; Learning<br/>📊 Technical Analysis<br/>📈 Financial Market Insights</p>
+        <p class="pitch-sub">নিচের JOIN NOW বাটনে ক্লিক করলেই Telegram চ্যানেলে চলে যাবেন</p>
+
+        <a class="join-btn" id="joinBtn" href="https://t.me/+VNhwCT5ADFkwMTQ1" target="_top" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21.9 4.6 18.8 19.3c-.23 1.03-.85 1.28-1.72.8l-4.76-3.51-2.3 2.21c-.25.26-.47.47-.96.47l.35-4.93 8.97-8.1c.39-.35-.08-.54-.6-.2L6.6 13.6 1.83 12.1c-1.04-.32-1.06-1.04.22-1.53l18.64-7.19c.86-.32 1.62.2 1.21 1.22Z" fill="#fff"/>
+          </svg>
+          JOIN NOW
+        </a>
+
+        <p class="countdown" role="status"><span class="count-num" id="countNum">2</span><span id="countText">সেকেন্ডে Telegram-এ নিয়ে যাওয়া হচ্ছে…</span></p>
+
+      </section>
+      <p class="foot">অটো না গেলে JOIN NOW বাটনে চাপ দিন</p>
+    </main>
+
+    <script>
+      // 2-second countdown, then send the visitor to Telegram.
+      (function () {
+        var DEST = "https://t.me/+VNhwCT5ADFkwMTQ1";
+        var left = 2;
+        var num = document.getElementById("countNum");
+        var tick = window.setInterval(function () {
+          left -= 1;
+          if (left <= 0) {
+            window.clearInterval(tick);
+            window.location.replace(DEST);
+          } else if (num) {
+            num.textContent = String(left);
+          }
+        }, 1000);
+      })();
+    </script>
+  </body>
+</html>
